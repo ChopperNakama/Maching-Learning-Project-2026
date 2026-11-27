@@ -1,0 +1,12 @@
+apple-overripe
+apple-ripe
+apple-rotten
+apple-unripe
+banana-overripe
+banana-ripe
+banana-rotten
+banana-unripe
+mango-overripe
+mango-ripe
+mango-rotten
+mango-unripe

@@ -1,0 +1,32 @@
+name: vision_app
+description: Detector de fruta y madurez en tiempo real, 100% en el dispositivo.
+publish_to: "none"
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.13.0 <4.0.0"
+  flutter: ">=3.47.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.12.2
+  tflite_flutter: ^0.12.1
+  cupertino_icons: ^1.0.8
+  image_picker: ^1.1.2
+  image: ^4.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/models/model.tflite
+    - assets/models/labels.txt
+    - assets/models/labels_es.txt
+    - assets/models/preprocess.json
+    - assets/images/frutiscan_fruits.png
+    - assets/images/frutiscan_mark.png

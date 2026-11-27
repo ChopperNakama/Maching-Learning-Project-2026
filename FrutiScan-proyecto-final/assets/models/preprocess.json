@@ -1,0 +1,25 @@
+{
+  "image_size": 320,
+  "crop": "center_square",
+  "color_order": "RGB",
+  "scale": 0.00392157,
+  "input_layout": "NCHW",
+  "output_layout": "NCHW",
+  "conf_threshold": 0.25,
+  "iou_threshold": 0.45,
+  "max_detections": 20,
+  "classes": [
+    "apple-overripe",
+    "apple-ripe",
+    "apple-rotten",
+    "apple-unripe",
+    "banana-overripe",
+    "banana-ripe",
+    "banana-rotten",
+    "banana-unripe",
+    "mango-overripe",
+    "mango-ripe",
+    "mango-rotten",
+    "mango-unripe"
+  ]
+}
